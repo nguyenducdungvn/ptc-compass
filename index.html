@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHATECO Compass</title>
+<link rel="icon" href="assets/fav.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/compass.css">
+</head>
+<body>
+<div class="brand">
+  <a class="logo" href="#home"><img id="logo" src="assets/logo.png" alt="PHATECO"></a>
+  <a class="nm" href="#home" style="text-decoration:none">COMPASS<small>La bàn điều hành – phân tích hộp thư</small></a>
+  <div class="tools"><span class="chip" id="acct">Chưa kết nối Gmail</span><button id="btnConnect" type="button">Kết nối Gmail</button></div>
+</div>
+<nav class="sub" id="topnav" style="padding:0 max(4vw,16px);margin:0"></nav>
+<main id="main"><section class="band"><div class="wrap"><p>Đang tải Compass…</p></div></section></main>
+<footer class="band"><div class="wrap src">PHATECO Compass · Solidarity, Cooperation &amp; Cosuccess · Dữ liệu chỉ lưu trên máy này. Gmail được mở ở chế độ chỉ đọc.</div></footer>
+
+<dialog id="dlgConnect"><div class="band">
+  <h2>Kết nối Gmail</h2>
+  <p>Nhập email công ty rồi bấm Đăng nhập. Google sẽ hỏi bạn cho phép Compass <b>đọc</b> thư (không gửi, không xóa).</p>
+  <div class="form">
+    <label class="f">Email đăng nhập<input id="cEmail" type="email" autocomplete="email" placeholder="ten@phateco.com"></label>
+    <label class="f">Tên miền nội bộ<input id="cInternal" placeholder="phateco.com, phateco.vn"></label>
+    <label class="f" id="cClientRow">Google OAuth Client ID (do IT cung cấp)<input id="cClient" placeholder="xxxx.apps.googleusercontent.com"></label>
+  </div>
+  <p class="src" id="cErr" role="status"></p>
+  <div class="row"><button id="cGo" type="button">Đăng nhập và cấp quyền</button><button class="ghost" id="cDemo" type="button">Xem thử bằng dữ liệu mẫu</button><button class="ghost" id="cCancel" type="button">Đóng</button></div>
+</div></dialog>
+
+<script src="config.js"></script>
+<script src="data/baseline.js" onerror="this.remove()"></script>
+<script src="data/insights-private.js" onerror="this.remove()"></script>
+<script src="data/insights-strategy.js" onerror="this.remove()"></script>
+<script src="js/ui.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/gmail.js"></script>
+<script src="js/insights-public.js"></script>
+<script src="js/mod-meetings.js"></script>
+<script src="js/mod-mail.js"></script>
+<script src="js/mod-strategy.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

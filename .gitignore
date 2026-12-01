@@ -1,0 +1,13 @@
+# Dữ liệu nội bộ – KHÔNG đưa lên kho mã
+data/*
+!data/README.md
+*.doc
+*.docx
+*.pdf
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+node_modules/
+.DS_Store
+Thumbs.db
